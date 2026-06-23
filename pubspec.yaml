@@ -1,0 +1,46 @@
+name: flutter_application_2
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+  shared_preferences: ^2.0.6
+  http: ^1.2.2
+  smooth_page_indicator: ^1.0.0
+  cupertino_icons: ^1.0.6
+  intl: ^0.18.0 
+
+
+  # Uncomment the following line if you need internationalization support
+  # flutter_localizations:
+  #   sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - gambar/logo.png
+    - gambar/logo1.png
+    - gambar/go.png
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-Bold.ttf
+        - asset: fonts/Poppins-Regular.ttf
+
+
+flutter_icons:
+  android: true  # Aktifkan ikon untuk Android
+  ios: true      # Aktifkan ikon untuk iOS
+  image_path: "gambar/logo1.png"  # Ganti dengan lokasi gambar ikon yang Anda inginkan
